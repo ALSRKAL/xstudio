@@ -138,4 +138,4 @@ model list, picker grouping and fallback logic pick it up automatically.
 
 ## 📄 License
 
-MIT
+MIT. See [LICENSE](LICENSE).
